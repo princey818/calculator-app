@@ -1,0 +1,33 @@
+<div class="calculator">
+  <h2>Simple Calculator</h2>
+
+<input type="text" [value]="currentInput" placeholder="0" readonly>
+<input type="text" [value]="result" placeholder="result" readonly>
+
+  <div class="buttons">
+    <button (click)="appendNumber('7')">7</button>
+    <button (click)="appendNumber('8')">8</button>
+    <button (click)="appendNumber('9')">9</button>
+    <button (click)="appendNumber('/')">/</button>
+
+    <button (click)="appendNumber('4')">4</button>
+    <button (click)="appendNumber('5')">5</button>
+    <button (click)="appendNumber('6')">6</button>
+    <button (click)="appendNumber('*')">*</button>
+
+    <button (click)="appendNumber('1')">1</button>
+    <button (click)="appendNumber('2')">2</button>
+    <button (click)="appendNumber('3')">3</button>
+    <button (click)="appendNumber('-')">-</button>
+
+    <button (click)="appendNumber('0')">0</button>
+    <button (click)="appendNumber('.')">.</button>
+    <button (click)="calculate()">=</button>
+    <button (click)="appendNumber('+')">+</button>
+
+    <button class="clear-btn" (click)="clear()">Clear</button>
+
+
+    </div>
+
+</div>
